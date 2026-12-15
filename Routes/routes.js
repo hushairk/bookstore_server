@@ -1,37 +1,6 @@
-// const express=require('express')
-// const userController=require('../controller/userController')
-// const bookController = require('../Controller/bookController')
-// const authMiddleware=require('../Middlewares/authMiddleware')
-// const multerMiddleware=require('../Middlewares/multerMiddleware')
-
-// //to set up routes outside express server,create Object for Router class in express
-// const router=new express.Router()
-
-// //register
-// router.post('/register',userController.registerController)
-// router.post('/login',userController.loginController)
-// router.post('/google-login',userController.googleLogin)
-// router.get('/homebooks', bookController.getHomePageBookController);
-
-
-// //------------authorized user------
-
-// router.put('/user/edit/:id',authMiddleware,multerMiddleware.single('picture'),userController.userEditController)
-// router.post('/add-book', authMiddleware, multerMiddleware.array('uploadImages'), bookController.addBookController)
-// // router.get('/homebooks', bookController.getHomePageBookController)
-// router.get('/all-books', authMiddleware, bookController.getUserBookController)
-// router.get('/user-books', authMiddleware, bookController.getBooksPageBookController)
-
-
-// module.exports=router
-
-
-
-
-
 
 const express=require('express')
-const userController=require('../controller/userController')
+const userController=require('../Controller/userController')
 const bookController=require('../Controller/bookController')
 const authMiddleware=require('../Middlewares/authMiddleware')
 const adminMiddleware=require('../Middlewares/adminMiddleware')
